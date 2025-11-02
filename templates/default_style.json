@@ -1,0 +1,33 @@
+{
+  "font": "assets/Poppins-Bold.ttf",
+  "caption_style": {
+    "font_size": 48,
+    "color": "#FFFFFF",
+    "position": ["center", 0.65]
+  },
+  "header_style": {
+    "font_size": 60,
+    "color": "#FFFFFF",
+    "position": ["center", 0.15],
+    "bg_color": "#4A00E0",
+    "bg_opacity": 1.0,
+    "padding": 20
+  },
+  "logo_style": {
+    "path": "logo_watermark.png",
+    "position": ["left", "top"],
+    "margin": 20,
+    "size": [150, -1]
+  },
+  "animation": {
+    "fade_in": 0.3,
+    "fade_out": 0.3
+  },
+  "video": {
+    "resolution": [
+      720,
+      1280
+    ],
+    "fps": 24
+  }
+}

@@ -1,0 +1,50 @@
+
+{
+  "clips": [
+    {
+      "id": 1,
+      "start_time": "00:02:45",
+      "end_time": "00:03:06",
+      "duration": 21,
+      "clip_title": "Uang: High Score Kehidupan dan Ukuran Kapasitas Seseorang",
+      "hook": "Uang adalah high score dalam kehidupan lu, memang bisa mengukur kapasitas seseorang dari uang yang dia punya kenapa? Karena orang miskin itu pasti goblok.",
+      "reason": "Klip ini sangat provokatif dan kontroversial, menghubungkan kemiskinan dengan kebodohan. Pernyataan ini akan memicu perdebatan sengit dan reaksi kuat, menjadikannya sangat berpotensi viral."
+    },
+    {
+      "id": 2,
+      "start_time": "00:01:07",
+      "end_time": "00:01:29",
+      "duration": 22,
+      "clip_title": "Dunia Jahat Untuk Orang Miskin: Kamu Tidak Akan Dipandang",
+      "hook": "Dunia ini jahat untuk orang yang miskin, dunia ini enggak peduli ya kalau lu miskin... lu enggak akan dipandang sama keluarga besar lu, bahkan sama keluarga dekat lu sendiri.",
+      "reason": "Pesan yang blak-blakan dan brutal mengenai realitas sosial dan pandangan terhadap kemiskinan. Ini adalah 'red pill' yang keras dan seringkali jadi viral karena kejujurannya yang menyakitkan."
+    },
+    {
+      "id": 3,
+      "start_time": "00:06:04",
+      "end_time": "00:06:34",
+      "duration": 30,
+      "clip_title": "Kalau Miskin Itu Salahmu, Dunia Tak Peduli!",
+      "hook": "Kalau lu masih miskin di saat ini Itu semua adalah salah lu... gua enggak bakal kasih lu 10 juta, lu mati aja gua enggak peduli ya ngapain gua kasih lu 10 juta.",
+      "reason": "Ini adalah segmen paling ofensif dan shocking. Pernyataan 'lu mati aja gua enggak peduli' sangat ekstrem dan pasti akan memicu kemarahan, perdebatan, dan sekaligus menarik perhatian yang sangat besar di media sosial."
+    },
+    {
+      "id": 4,
+      "start_time": "00:07:38",
+      "end_time": "00:08:00",
+      "duration": 22,
+      "clip_title": "Motivasi Saja Tak Cukup: Masa Depanmu Belajar Atau Mati",
+      "hook": "Timothti Itu kalau motivasi Gua suka dengerin, tapi kalau crypto enggak dulu. Itu lu goblok atau apa, itu lu monyet dari planet mana lu enggak ngerti semua?",
+      "reason": "Mengandung serangan langsung terhadap orang-orang yang selektif dalam mendengarkan saran, terutama mengenai tren masa depan seperti crypto dan AI. Bahasa yang agresif dan ultimatum 'antara lu belajar atau lu mati' memberikan hook yang kuat."
+    },
+    {
+      "id": 5,
+      "start_time": "00:16:47",
+      "end_time": "00:17:20",
+      "duration": 33,
+      "clip_title": "Anak Muda Akan Rebut Semua Nasi Tua: Jangan Menyesal!",
+      "hook": "Jangan lu nonton ini sampai 40 tahun lagi terus lu menyesal kenapa karena bayi lu umur 40 tahun akan anak-anak muda ya yang umur 20-23 tahun akan bantai lu.",
+      "reason": "Pesan ancaman dan peringatan keras kepada generasi yang lebih tua bahwa mereka akan digeser oleh anak muda yang lebih adaptif. Ini menciptakan urgensi dan memprovokasi pemikiran tentang persaingan antar generasi, sangat relevan untuk konten viral."
+    }
+  ]
+}

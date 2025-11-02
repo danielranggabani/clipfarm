@@ -1,0 +1,9 @@
+streamlit
+ffmpeg-python
+moviepy
+yt-dlp
+speechrecognition
+pydub
+requests
+google-generativeai
+python-dotenv
